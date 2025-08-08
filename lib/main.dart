@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_bio_validar_cambio_bio/home_page.dart';
+import 'package:flutter_bio_validar_cambio_bio/login_page.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 void main() {
@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(),
+      home: const LoginPage(),
     );
   }
 }
