@@ -19,11 +19,15 @@ class LoginPage extends ConsumerWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: <Widget>[
             ElevatedButton(
-              onPressed: controller.iniciarBiometria,
+              onPressed: controller.checkKeyBiometric,
               child: Text('Iniciar biometria'),
             ),
-            Text('Message: ${estado.message}'),
-            Text('_counter', style: Theme.of(context).textTheme.headlineMedium),
+            Text('Error: ${estado.message1}'),
+            ElevatedButton(
+              onPressed: controller.registerKeyBiometric,
+              child: Text('Iniciar biometria'),
+            ),
+            Text('Error: ${estado.message2}'),
           ],
         ),
       ),

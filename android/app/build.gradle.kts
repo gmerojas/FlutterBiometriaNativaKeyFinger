@@ -42,3 +42,7 @@ android {
 flutter {
     source = "../.."
 }
+
+dependencies {
+    implementation("androidx.biometric:biometric-ktx:1.2.0-alpha04")
+}
